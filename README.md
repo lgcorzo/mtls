@@ -418,16 +418,16 @@ This repository is maintained as an essential component of the **Dark Gravity Fa
 +-----------------------------------------------------------------------+
 ```
 
-### Sovereign MinIO Ecosystem (38 Repositories)
+<!--DG:ECOSYSTEM-POINTER-->
+## Dark Gravity & Sovereign Storage Ecosystem
 
-| Category | Repositories |
-| :--- | :--- |
-| **Core Storage & Server** | `lgcorzo/minio`, `lgcorzo/mc`, `lgcorzo/console`, `lgcorzo/operator`, `lgcorzo/directpv` |
-| **Security, KMS & Auth** | `lgcorzo/kes`, `lgcorzo/mtls`, `lgcorzo/kms-go`, `lgcorzo/pkg`, `lgcorzo/madmin-go`, `lgcorzo/minio-go` |
-| **Performance & SIMD Acceleration** | `lgcorzo/sha256-simd`, `lgcorzo/md5-simd`, `lgcorzo/blake2b-simd`, `lgcorzo/siphash-simd`, `lgcorzo/dsimd`, `lgcorzo/highwayhash` |
-| **Storage Extensions & Compression** | `lgcorzo/s3select`, `lgcorzo/compress`, `lgcorzo/parquet-go`, `lgcorzo/csv`, `lgcorzo/zip` |
-| **Distributed System Infrastructure** | `lgcorzo/mux`, `lgcorzo/certgen`, `lgcorzo/dnscache`, `lgcorzo/net`, `lgcorzo/sys` |
-| **Support Libraries & Utilities** | `lgcorzo/elf`, `lgcorzo/color`, `lgcorzo/cli`, `lgcorzo/filepath`, `lgcorzo/argon2`, `lgcorzo/bcrypto`, `lgcorzo/crypto`, `lgcorzo/xnet`, `lgcorzo/wildcard`, `lgcorzo/event` |
+This repository is an actively maintained component of the **@lgcorzo Sovereign Storage & Dark Gravity Portfolio** (`63` public repositories: `61` active + `2` archived; `22` non-fork + `41` forks, with `lgcorzo/kes` archived `FROZEN_READONLY`).
+
+Rather than duplicating the full multi-repository catalog inside each fork, the canonical, CI-verified repository map and fork governance policy are maintained in one place:
+- **Canonical Repository Map**: <https://lgcorzo.github.io/REPOSITORIES.md>
+- **Fork Governance & Policy**: <https://lgcorzo.github.io/fork-policy.html>
+- **Unified Ecosystem Portal**: <https://lgcorzo.github.io/start-here/>
+<!--/DG:ECOSYSTEM-POINTER-->
 
 ---
 
