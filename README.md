@@ -1,4 +1,4 @@
-Maintained fork of [minio/mtls](https://github.com/minio/mtls). It applies security patches and maintenance fixes on top of upstream. Part of the [Dark Gravity](https://github.com/lgcorzo/rust_CACD_autonomous_factory) factory. License: Apache-2.0.
+Maintained fork of [minio/mtls](https://github.com/minio/mtls). It applies security patches and maintenance fixes on top of upstream. Part of the [Dark Gravity](https://github.com/lgcorzo/rust_CACD_autonomous_factory) factory. License: MIT.
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/lgcorzo/mtls.svg)](https://pkg.go.dev/github.com/lgcorzo/mtls)
 [![CI](https://github.com/lgcorzo/mtls/actions/workflows/ci.yml/badge.svg)](https://github.com/lgcorzo/mtls/actions/workflows/ci.yml)

@@ -2,7 +2,7 @@
 
 ## 1. Upstream Origin
 - **Upstream Repository:** [minio/mtls](https://github.com/minio/mtls)
-- **License:** Apache-2.0 (preserved in `LICENSE`)
+- **License:** MIT (preserved in `LICENSE`)
 - **Original Copyright & Attribution:** All upstream copyright notices and contributor attributions remain intact.
 
 ## 2. Purpose of the `@lgcorzo` Maintained Fork
